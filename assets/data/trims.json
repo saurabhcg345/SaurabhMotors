@@ -1,0 +1,62 @@
+[
+  {
+    "id": "t0",
+    "name": "Onyx cloth",
+    "price": 0
+  },
+  {
+    "id": "t1",
+    "name": "Ivory weave",
+    "price": 2100
+  },
+  {
+    "id": "t2",
+    "name": "Slate mesh",
+    "price": 4200
+  },
+  {
+    "id": "t3",
+    "name": "Sand suede",
+    "price": 6300
+  },
+  {
+    "id": "t4",
+    "name": "Chestnut",
+    "price": 8400
+  },
+  {
+    "id": "t5",
+    "name": "Ash weave",
+    "price": 10500
+  },
+  {
+    "id": "t6",
+    "name": "Carbon",
+    "price": 12600
+  },
+  {
+    "id": "t7",
+    "name": "Cream",
+    "price": 14700
+  },
+  {
+    "id": "t8",
+    "name": "Saddle",
+    "price": 16800
+  },
+  {
+    "id": "t9",
+    "name": "Burgundy",
+    "price": 18900
+  },
+  {
+    "id": "t10",
+    "name": "Ink suede",
+    "price": 21000
+  },
+  {
+    "id": "t11",
+    "name": "Pearl",
+    "price": 23100
+  }
+]

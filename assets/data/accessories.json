@@ -1,0 +1,242 @@
+[
+  {
+    "id": "a0",
+    "name": "Neck cushion",
+    "price": 500,
+    "category": "Interior comfort"
+  },
+  {
+    "id": "a1",
+    "name": "Lumbar pad",
+    "price": 670,
+    "category": "Interior comfort"
+  },
+  {
+    "id": "a2",
+    "name": "Armrest cover",
+    "price": 840,
+    "category": "Interior comfort"
+  },
+  {
+    "id": "a3",
+    "name": "Seat throw",
+    "price": 1010,
+    "category": "Interior comfort"
+  },
+  {
+    "id": "a4",
+    "name": "Footrest mat",
+    "price": 1180,
+    "category": "Interior comfort"
+  },
+  {
+    "id": "a5",
+    "name": "Sunshade",
+    "price": 1350,
+    "category": "Interior comfort"
+  },
+  {
+    "id": "a6",
+    "name": "Head cushion",
+    "price": 1520,
+    "category": "Interior comfort"
+  },
+  {
+    "id": "a7",
+    "name": "Door garnish",
+    "price": 1690,
+    "category": "Exterior styling"
+  },
+  {
+    "id": "a8",
+    "name": "Sill strip",
+    "price": 1860,
+    "category": "Exterior styling"
+  },
+  {
+    "id": "a9",
+    "name": "Mirror cap",
+    "price": 2030,
+    "category": "Exterior styling"
+  },
+  {
+    "id": "a10",
+    "name": "Handle accent",
+    "price": 2200,
+    "category": "Exterior styling"
+  },
+  {
+    "id": "a11",
+    "name": "Side stripe",
+    "price": 2370,
+    "category": "Exterior styling"
+  },
+  {
+    "id": "a12",
+    "name": "Bonnet decal",
+    "price": 2540,
+    "category": "Exterior styling"
+  },
+  {
+    "id": "a13",
+    "name": "Wheel accent",
+    "price": 2710,
+    "category": "Exterior styling"
+  },
+  {
+    "id": "a14",
+    "name": "USB cable",
+    "price": 2880,
+    "category": "Infotainment"
+  },
+  {
+    "id": "a15",
+    "name": "Audio adapter",
+    "price": 3050,
+    "category": "Infotainment"
+  },
+  {
+    "id": "a16",
+    "name": "Tablet mount",
+    "price": 3220,
+    "category": "Infotainment"
+  },
+  {
+    "id": "a17",
+    "name": "Media hub",
+    "price": 3390,
+    "category": "Infotainment"
+  },
+  {
+    "id": "a18",
+    "name": "Speaker set",
+    "price": 3560,
+    "category": "Infotainment"
+  },
+  {
+    "id": "a19",
+    "name": "Cable kit",
+    "price": 3730,
+    "category": "Infotainment"
+  },
+  {
+    "id": "a20",
+    "name": "Charging pad",
+    "price": 3900,
+    "category": "Infotainment"
+  },
+  {
+    "id": "a21",
+    "name": "Key case",
+    "price": 4070,
+    "category": "Convenience"
+  },
+  {
+    "id": "a22",
+    "name": "Bottle holder",
+    "price": 4240,
+    "category": "Convenience"
+  },
+  {
+    "id": "a23",
+    "name": "Travel mug",
+    "price": 4410,
+    "category": "Convenience"
+  },
+  {
+    "id": "a24",
+    "name": "Umbrella",
+    "price": 4580,
+    "category": "Convenience"
+  },
+  {
+    "id": "a25",
+    "name": "Coin tray",
+    "price": 4750,
+    "category": "Convenience"
+  },
+  {
+    "id": "a26",
+    "name": "Tissue box",
+    "price": 4920,
+    "category": "Convenience"
+  },
+  {
+    "id": "a27",
+    "name": "Car cover",
+    "price": 5090,
+    "category": "Convenience"
+  },
+  {
+    "id": "a28",
+    "name": "Mud flaps",
+    "price": 5260,
+    "category": "Vehicle protection"
+  },
+  {
+    "id": "a29",
+    "name": "Door guard",
+    "price": 5430,
+    "category": "Vehicle protection"
+  },
+  {
+    "id": "a30",
+    "name": "Boot liner",
+    "price": 5600,
+    "category": "Vehicle protection"
+  },
+  {
+    "id": "a31",
+    "name": "Floor mats",
+    "price": 5770,
+    "category": "Vehicle protection"
+  },
+  {
+    "id": "a32",
+    "name": "Scratch film",
+    "price": 5940,
+    "category": "Vehicle protection"
+  },
+  {
+    "id": "a33",
+    "name": "Glass cloth",
+    "price": 6110,
+    "category": "Vehicle protection"
+  },
+  {
+    "id": "a34",
+    "name": "Cargo net",
+    "price": 6280,
+    "category": "Vehicle protection"
+  },
+  {
+    "id": "a35",
+    "name": "Boot box",
+    "price": 6450,
+    "category": "Luggage and storage"
+  },
+  {
+    "id": "a36",
+    "name": "Seat pocket",
+    "price": 6620,
+    "category": "Luggage and storage"
+  },
+  {
+    "id": "a37",
+    "name": "Packing cubes",
+    "price": 6790,
+    "category": "Luggage and storage"
+  },
+  {
+    "id": "a38",
+    "name": "Cool bag",
+    "price": 6960,
+    "category": "Luggage and storage"
+  },
+  {
+    "id": "a39",
+    "name": "Luggage straps",
+    "price": 7130,
+    "category": "Luggage and storage"
+  }
+]

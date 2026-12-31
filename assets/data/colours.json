@@ -1,0 +1,74 @@
+[
+  {
+    "id": "c0",
+    "name": "Racing red",
+    "hex": "#d90429",
+    "price": 0
+  },
+  {
+    "id": "c1",
+    "name": "Glacier",
+    "hex": "#f5f6fa",
+    "price": 1200
+  },
+  {
+    "id": "c2",
+    "name": "Graphite",
+    "hex": "#45464a",
+    "price": 2400
+  },
+  {
+    "id": "c3",
+    "name": "Ocean",
+    "hex": "#216c88",
+    "price": 3600
+  },
+  {
+    "id": "c4",
+    "name": "Midnight",
+    "hex": "#101010",
+    "price": 4800
+  },
+  {
+    "id": "c5",
+    "name": "Silver",
+    "hex": "#b8bcc2",
+    "price": 6000
+  },
+  {
+    "id": "c6",
+    "name": "Amber",
+    "hex": "#ef9220",
+    "price": 7200
+  },
+  {
+    "id": "c7",
+    "name": "Pine",
+    "hex": "#20594f",
+    "price": 8400
+  },
+  {
+    "id": "c8",
+    "name": "Sapphire",
+    "hex": "#223795",
+    "price": 9600
+  },
+  {
+    "id": "c9",
+    "name": "Copper",
+    "hex": "#b45828",
+    "price": 10800
+  },
+  {
+    "id": "c10",
+    "name": "Plum",
+    "hex": "#681847",
+    "price": 12000
+  },
+  {
+    "id": "c11",
+    "name": "Champagne",
+    "hex": "#dfc695",
+    "price": 13200
+  }
+]

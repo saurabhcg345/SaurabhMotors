@@ -1,0 +1,122 @@
+[
+  {
+    "id": "g0",
+    "category": "Showroom interiors",
+    "name": "Showroom interiors / 1",
+    "image": "g0"
+  },
+  {
+    "id": "g1",
+    "category": "Showroom interiors",
+    "name": "Showroom interiors / 2",
+    "image": "g1"
+  },
+  {
+    "id": "g2",
+    "category": "Showroom interiors",
+    "name": "Showroom interiors / 3",
+    "image": "g2"
+  },
+  {
+    "id": "g3",
+    "category": "Showroom interiors",
+    "name": "Showroom interiors / 4",
+    "image": "g3"
+  },
+  {
+    "id": "g4",
+    "category": "Vehicle exteriors",
+    "name": "Vehicle exteriors / 5",
+    "image": "g4"
+  },
+  {
+    "id": "g5",
+    "category": "Vehicle exteriors",
+    "name": "Vehicle exteriors / 6",
+    "image": "g5"
+  },
+  {
+    "id": "g6",
+    "category": "Vehicle exteriors",
+    "name": "Vehicle exteriors / 7",
+    "image": "g6"
+  },
+  {
+    "id": "g7",
+    "category": "Vehicle exteriors",
+    "name": "Vehicle exteriors / 8",
+    "image": "g7"
+  },
+  {
+    "id": "g8",
+    "category": "Luxury interiors",
+    "name": "Luxury interiors / 9",
+    "image": "g8"
+  },
+  {
+    "id": "g9",
+    "category": "Luxury interiors",
+    "name": "Luxury interiors / 10",
+    "image": "g9"
+  },
+  {
+    "id": "g10",
+    "category": "Luxury interiors",
+    "name": "Luxury interiors / 11",
+    "image": "g10"
+  },
+  {
+    "id": "g11",
+    "category": "Luxury interiors",
+    "name": "Luxury interiors / 12",
+    "image": "g11"
+  },
+  {
+    "id": "g12",
+    "category": "Electric mobility",
+    "name": "Electric mobility / 13",
+    "image": "g12"
+  },
+  {
+    "id": "g13",
+    "category": "Electric mobility",
+    "name": "Electric mobility / 14",
+    "image": "g13"
+  },
+  {
+    "id": "g14",
+    "category": "Electric mobility",
+    "name": "Electric mobility / 15",
+    "image": "g14"
+  },
+  {
+    "id": "g15",
+    "category": "Electric mobility",
+    "name": "Electric mobility / 16",
+    "image": "g15"
+  },
+  {
+    "id": "g16",
+    "category": "Automotive lifestyle",
+    "name": "Automotive lifestyle / 17",
+    "image": "g16"
+  },
+  {
+    "id": "g17",
+    "category": "Automotive lifestyle",
+    "name": "Automotive lifestyle / 18",
+    "image": "g17"
+  },
+  {
+    "id": "g18",
+    "category": "Vehicle details",
+    "name": "Vehicle details / 19",
+    "image": "g18"
+  },
+  {
+    "id": "g19",
+    "category": "Vehicle details",
+    "name": "Vehicle details / 20",
+    "image": "g19"
+  }
+]

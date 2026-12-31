@@ -1,0 +1,32 @@
+[
+  {
+    "id": "s0",
+    "name": "Anvi",
+    "role": "Sales"
+  },
+  {
+    "id": "s1",
+    "name": "Karan",
+    "role": "Design"
+  },
+  {
+    "id": "s2",
+    "name": "Zoya",
+    "role": "Electric mobility"
+  },
+  {
+    "id": "s3",
+    "name": "Neel",
+    "role": "Finance"
+  },
+  {
+    "id": "s4",
+    "name": "Ira",
+    "role": "Ownership"
+  },
+  {
+    "id": "s5",
+    "name": "Arun",
+    "role": "Hospitality"
+  }
+]
